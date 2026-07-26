@@ -4,6 +4,7 @@ slug: japan-beyond-places
 description: A personal reflection on Japan beyond its famous places - the quiet discipline, respect for shared spaces, public behaviour, trust, and the small moments that left a lasting impression on me.
 published: 2026-05-20
 cover: "[[posts/_travels/_2026/_japan/attachments/Japan-Cover.png]]"
+draft: true
 ---
 
 Some trips begin long before the flight.
