@@ -40,7 +40,7 @@
     "_templates"
   ],
   "announceUpdates": "major",
-  "version": "2.19.1",
+  "version": "2.23.0",
   "globalVariables": {},
   "onePageInputEnabled": false,
   "disableOnlineFeatures": true,
