@@ -40,12 +40,6 @@ browse:
     - key: tags
       slug: tags
       label: Tags
-    - key: theme
-      slug: themes
-      label: Themes
-    - key: places
-      slug: places
-      label: Places
     - key: series
       slug: series
       label: Series

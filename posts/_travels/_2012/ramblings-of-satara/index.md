@@ -4,15 +4,12 @@ slug: ramblings-of-satara
 description: ""
 published: 2012-08-22
 tags:
-  - hiking
+  - forts
+  - road-trip
 cover: "[[posts/_travels/_2012/ramblings-of-satara/attachments/Satara-Ranges.jpg]]"
 lang: mr
 meta:
-  countries:
-    - India
   category: travels
-  theme:
-    - heritage
 ---
 गेल्या आठवड्यात १५ ऑगस्टला जोडून सुट्ट्या घेतल्या कि नाही तुम्ही? अनायसे भरपूर मोठा वीकेंड मिळत होता त्याचा फायदा ट्रेकर मंडळींनी नक्कीच घेतला असणार. आम्हीसुद्धा वाहत्या गंगेत हात धुवून घेतले हे काही वेगळे सांगायला नको.
 

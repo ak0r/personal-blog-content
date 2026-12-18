@@ -4,15 +4,12 @@ slug: how-we-plan-trek
 description: ""
 published: 2012-07-11
 tags:
+  - essays
   - hiking
 cover: "[[posts/_travels/_2012/how-we-plan-trek/attachments/how-we-plan-treks-00.jpg]]"
 lang: mr
 meta:
-  countries:
-    - India
   category: travels
-  theme:
-    - reflections
 ---
 **पूर्वरंग:** नुकतीच [एक भटकंती](http://amitkul.in/blog "माझ्या भटकंती") पार पडलेली असते. फोटोग्राफर मंडळींनी [फेसबुकवर](http://www.facebook.com/AmitSK.Photography "My FB Page") आपापले रंग दाखवलेले असतात तर काही (अति-) उत्साही मंडळी (माझ्यासारखी) भटकंतीच्या आठवणी लिखाणात उतरवण्याचे काम करीत असतात आणि त्यातच दुसऱ्याच दिवशी.... 
 

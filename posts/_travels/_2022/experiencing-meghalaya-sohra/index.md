@@ -5,14 +5,11 @@ description: ""
 published: 2022-09-12
 cover: "[[posts/_travels/_2022/experiencing-meghalaya-sohra/attachments/Meghalaya-20211207-005.jpg]]"
 tags:
-  - travel-log
+  - nature
+  - caves
 lang: en
 meta:
-  countries:
-    - India
   category: travels
-  theme:
-    - nature
 ---
 The first time I heard of Cherrapunjee was in school when I learned that it is the location with the most rainfall in the world. Evidently, I was pleased to learn that India was home to such a location. And ever since, I've wanted to go to the "wettest location in the world." Among the various attractions in Cherrapunjee (sometimes referred to as Sohra), the waterfalls nearby have long been my favourites. Eventually, the nearby city of Mawsynram surpassed Cherrapunjee as the world's wettest location.
 

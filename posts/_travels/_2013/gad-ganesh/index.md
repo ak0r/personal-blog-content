@@ -4,16 +4,12 @@ slug: gad-ganesh
 description: ""
 published: 2013-09-09
 tags:
-  - history
+  - forts
+  - temples
 cover: "[[posts/_travels/_2013/gad-ganesh/attachments/Ganesh-Harish-Pushkarani.jpg]]"
 lang: mr
 meta:
-  countries:
-    - India
   category: travels
-  theme:
-    - heritage
-    - culture
 ---
 सह्याद्रीची भटकंती करत असताना कुठल्याही गड किल्ल्यावर २ देव हमखास आढळून येतात. हनुमान आणि गणपती… आज गणेश चतुर्थीच्या निमित्त काही आडबाजूच्या थोड्याशा दुर्लक्षित पण तरीसुद्धा शेकडो वर्षापासून टिकून असलेल्या गड किल्यावरच्या ११ गणेश मूर्तीं बद्दलची ही माहिती... 
 

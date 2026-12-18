@@ -4,15 +4,11 @@ slug: waiting-for-monsoon
 description: ""
 published: 2013-06-04
 tags:
-  - thought
+  - essays
 cover: "[[posts/_travels/_2013/waiting-for-monsoon/attachments/Monsoon-2.jpg]]"
 lang: mr
 meta:
-  countries:
-    - India
   category: travels
-  theme:
-    - reflections
 ---
 तुला सांगितलं होतं वेळेवर यायला...  
 तुला सांगितला होतं.मुसळधार पडायला...  

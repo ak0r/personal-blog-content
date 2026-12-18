@@ -5,15 +5,11 @@ description: Photos from a quick visit to Malhargad Fort and Mastani Lake
 published: 2021-09-13
 cover: "[[posts/_travels/_2021/malhargad-mastani-lake/attachments/WebMalhargad-008.jpg]]"
 tags:
+  - forts
   - hiking
 lang: en
 meta:
-  countries:
-    - India
   category: travels
-  theme:
-    - heritage
-    - history
 ---
 Recently I happened to travel with creative blogger friend Siddhartha for a day and we visited some places around Pune. Here are some of the clicks from the trip showcasing Malhargad and Mastani Lake.
 

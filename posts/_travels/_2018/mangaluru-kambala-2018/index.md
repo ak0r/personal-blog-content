@@ -4,15 +4,11 @@ slug: mangaluru-kambala-2018
 description: ""
 published: 2018-03-26
 tags:
-  - festival
+  - culture
 cover: "[[posts/_travels/_2018/mangaluru-kambala-2018/attachments/Kambala-750-8.jpg]]"
 lang: en
 meta:
-  countries:
-    - India
   category: travels
-  theme:
-    - culture
 ---
 There is always a desire in me to reach the core areas of countries. Exploring particular places of the countries where the culture, the struggle, and the living is harsh, truthful and courageous.
 
