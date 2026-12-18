@@ -6,12 +6,13 @@ published: 2018-06-19
 tags:
   - photowalk
 cover: "[[posts/_travels/_2018/photowalk-pune-market/attachments/Mandai8-square.jpg]]"
-countries:
-  - India
-category: travels
-theme:
-  - urban
 lang: en
+meta:
+  countries:
+    - India
+  category: travels
+  theme:
+    - urban
 ---
 It has been long that I have gone out there and strolled in one of the favourite photography destinations of Pune, Mandai. I was in dual mind whether to carry my DSLR or to just go out there and make the maximum use of my phone, which gives a range of colours and works brilliantly in low light. Yes, I went out there taking my mobile phone only!
 

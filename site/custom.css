@@ -1,0 +1,9 @@
+/* amitkul.in overrides for Tiny. Tiny's own CSS is in the `tiny` cascade
+   layer, so these rules win without !important. */
+
+/* Devanagari for the Marathi posts; Geist stays first for Latin text. */
+@import url("https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600&display=swap");
+
+:root {
+  --font-script-sans: "Mukta";
+}

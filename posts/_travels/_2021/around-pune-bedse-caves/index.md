@@ -4,15 +4,16 @@ slug: around-pune-bedse-caves
 description: ""
 published: 2021-09-29
 cover: "[[posts/_travels/_2021/around-pune-bedse-caves/attachments/Bedse-IG-10-1.jpg]]"
-countries:
-  - India
-category: travels
-theme:
-  - heritage
-  - architecture
 tags:
   - history
 lang: en
+meta:
+  countries:
+    - India
+  category: travels
+  theme:
+    - heritage
+    - architecture
 ---
 Bedse Caves (also known as Bedsa Caves) are a group of Buddhist rock-cut monuments situated near Lonavla, Pune. The history of the caves can be traced back to the Satavahana period in the 1st century BCE.
 

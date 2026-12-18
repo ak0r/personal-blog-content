@@ -4,14 +4,15 @@ slug: camping-guide
 description: ""
 published: 2016-02-05
 cover: "[[posts/_travels/_2016/camping-guide/attachments/Websize-Saltar-Camp.jpg]]"
-countries:
-  - India
-category: travels
 tags:
   - camping
-theme:
-  - nature
 lang: mr
+meta:
+  countries:
+    - India
+  category: travels
+  theme:
+    - nature
 ---
 सध्या सोशल नेटवर्कींग साईटसमुळे भटकंतीच प्रचंड आकर्षण निर्माण झालंय. गड किल्ले, जंगल सफारी, ऐतिहासिक ठिकाणे अजून काय काय. यातच एक भर पडत आहे ती कॅम्पिंगची... शहराच्या गोंगाटापासून लांबवर एखादी रात्र मित्रांसमवेत किंवा कुटुंबासमवेत तंबू ठोकून घालवायला कोणाला नाही आवडणार??
 

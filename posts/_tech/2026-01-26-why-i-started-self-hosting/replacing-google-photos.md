@@ -8,9 +8,9 @@ tags:
   - privacy
 cover: "[[posts/_tech/2026-01-26-why-i-started-self-hosting/attachments/immich.png]]"
 draft: true
-series: Why I Started Self-Hosting
-order: 3
-category: tech
+meta:
+  series: Why I Started Self-Hosting
+  category: tech
 ---
 ## The Trigger
 

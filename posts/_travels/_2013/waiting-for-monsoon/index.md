@@ -6,12 +6,13 @@ published: 2013-06-04
 tags:
   - thought
 cover: "[[posts/_travels/_2013/waiting-for-monsoon/attachments/Monsoon-2.jpg]]"
-countries:
-  - India
-category: travels
-theme:
-  - reflections
 lang: mr
+meta:
+  countries:
+    - India
+  category: travels
+  theme:
+    - reflections
 ---
 तुला सांगितलं होतं वेळेवर यायला...  
 तुला सांगितला होतं.मुसळधार पडायला...  

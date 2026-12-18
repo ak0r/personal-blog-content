@@ -7,10 +7,10 @@ tags:
   - self-hosting
   - privacy
 cover: "[[posts/_tech/2026-01-26-why-i-started-self-hosting/attachments/homelab.png]]"
-series: Why I Started Self-Hosting
-order: 1
 draft: true
-category: tech
+meta:
+  series: Why I Started Self-Hosting
+  category: tech
 ---
 I've been using Google Drive for years. Gmail since college. Google Photos has every picture from the last decade. It worked fine. Until I started paying attention to what "free" actually costs.
 

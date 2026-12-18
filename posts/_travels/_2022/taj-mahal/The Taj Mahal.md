@@ -5,14 +5,15 @@ published: 2022-11-21
 tags:
   - travel-log
 cover: "[[posts/_travels/_2022/taj-mahal/attachments/Taj-Mahal-14.jpg]]"
-countries:
-  - India
-places:
-  - Agra
-theme:
-  - heritage
-category: travels
 lang: en
+meta:
+  countries:
+    - India
+  places:
+    - Agra
+  theme:
+    - heritage
+  category: travels
 ---
 India is a home of many wonders natural and man-made, and one of the most iconic and awe-inspiring landmarks in the country is the Taj Mahal. This beautiful mausoleum is a symbol of love and devotion, and it's a must-see destination for anyone visiting India.
 

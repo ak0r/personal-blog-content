@@ -4,14 +4,15 @@ slug: bhigwan-bird-watching
 description: ""
 published: 2022-02-12
 cover: "[[posts/_travels/_2022/bhigwan-bird-watching/attachments/Web_untitled-29.jpg]]"
-countries:
-  - India
 tags:
   - birdwatching
-category: travels
-theme:
-  - nature
 lang: en
+meta:
+  countries:
+    - India
+  category: travels
+  theme:
+    - nature
 ---
 Bhigwan is a small town on the banks of Ujani lake, approx 100 km from Pune. The nearby villages mainly Kumbhargaon, Diksal host various beautiful migratory birds.
 

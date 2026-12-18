@@ -7,12 +7,13 @@ tags:
   - road-trip
   - history
 cover: "[[posts/_travels/_2013/kokan-fort-expedition/attachments/kokan-part0-durgyatri1.jpg]]"
-countries:
-  - India
-category: travels
-theme:
-  - heritage
 lang: mr
+meta:
+  countries:
+    - India
+  category: travels
+  theme:
+    - heritage
 ---
 आम्ही [ट्रेक कसे ठरवतो](https://amitkul.in/travels/how-we-plan-trek "आम्ही भटकंती कशी ठरवतो?") हे आत्तापर्यंत तुम्हाला माहित झाले असेलच परंतु हा ट्रेक (खरेतर दुर्गयात्रा) आधीच ठरली होती. मागच्या महिन्यातील [जावळी मोहिमेतच](https://amitkul.in/travels/chandra-mangal "येता जावळी जाता गोवळी!!!") पुढचा ट्रेक सी लेवलला करायचा ठरले होते. त्याला फक्त एक आखीव रेखीव स्वरूप देणे बाकी होते. आणि ते काम दोन मिशीवाल्यांनी (एक वारज्याची आणि [एक खराडीची](# "Pankaj Zarekar")) हाती घेतले होते. आंबेगाव बुद्रुकचे [“राजकुमार काकडे](www.ajaykakade.com "Ajay Kakade")” सी लेवल साठी “C Level” असल्याने त्यांनी फक्त बघ्याची भूमिका घेतली होती. आणि आमचा चौथा भिडू खंडूजीराव तर सेकण्ड होम साठी गोव्यातच पडीक असल्याने अति-उत्साही होते. त्यामुळे कमीतकमी चर्चेनंतर आमची कोकण दुर्गयात्रा “एकदम फायनल” झाली. नाताळ आणि नवीन वर्षाची गर्दी चुकविण्यासाठी आम्ही आदल्या आठवड्याचा बेत आखला होता.
 ![कोकण दुर्गयात्री - महेश, मी (अमित), अजय आणि पंकज](posts/_travels/_2013/kokan-fort-expedition/attachments/kokan-part0-durgyatri2.jpg)

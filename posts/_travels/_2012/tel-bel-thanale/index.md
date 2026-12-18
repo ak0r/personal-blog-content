@@ -5,12 +5,13 @@ published: 2012-04-04
 tags:
   - hiking
 cover: "[[posts/_travels/_2012/tel-bel-thanale/attachments/TelBel.jpg]]"
-countries:
-  - India
-category: travels
-theme:
-  - heritage
 lang: mr
+meta:
+  countries:
+    - India
+  category: travels
+  theme:
+    - heritage
 ---
 चार-पाच महिन्यापूर्वी [सुधागडचा](http://amitkul.in/sudhagad") ट्रेक झाला तेव्हा वेळेअभावी ठाणाळे लेणी बघायची राहून गेली होती. त्यामुळे परत कधीतरी घाटावरून उतरून हे लेणी बघायची असे ठरले होते. तो योग आत्ता जुळून आला. नेहमीचे भिडू तयार होतेच शिवाय सागर आणि स्वानंद-नभासुद्धा तयार झाले. त्यामुळे ठाणाळ्याची भटकंती फारच छान होणार होती. तेल-बेलच्या पठारावर मुक्कामी जायचे आणि तांबडं फुटायच्या आधीच घाट उतरायचा यावर एकमत झाले. 
 

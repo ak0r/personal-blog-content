@@ -6,12 +6,13 @@ published: 2011-03-01
 tags:
   - thought
 cover: "[[posts/_travels/_2011/travel-of-passenger/attachments/train.jpg]]"
-countries:
-  - India
-category: travels
-theme:
-  - urban
 lang: mr
+meta:
+  countries:
+    - India
+  category: travels
+  theme:
+    - urban
 ---
 > झुक झुक झुक झुक अगीन-गाडी, धुरांच्या रेषा हवेत काढी, पळती झाडे पाहूया... मामाच्या गावाला जाऊया...
 

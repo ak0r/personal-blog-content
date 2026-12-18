@@ -4,14 +4,15 @@ slug: temples-of-saswad
 description: A day trip to Saswaad
 published: 2021-09-17
 cover: "[[posts/_travels/_2021/temples-of-saswad/attachments/WebSaswad-Nikon-054.jpg]]"
-countries:
-  - India
-category: travels
-theme:
-  - heritage
 tags:
   - photowalk
 lang: en
+meta:
+  countries:
+    - India
+  category: travels
+  theme:
+    - heritage
 ---
 This is another set of images clicked during a day trip to Saswad with photographer and blogger friend [Siddhartha](https://www.sid-thewanderer.com/).
 
