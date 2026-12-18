@@ -1,5 +1,5 @@
 ---
-title: '[Two Spaces]'
+title: "[Two Spaces]"
 description: Travel stories, photography, tech, and notes from a curious life.
 url: https://amitkul.in
 locale: en
@@ -7,9 +7,6 @@ author:
   name: Amit Kulkarni
   bio: Solution Architect, photographer, traveler, and builder of thoughtful things.
   url: https://amitkul.in
-  # avatar: /images/avatar.jpg
-# logo: /images/logo.svg
-# ogImage: /images/og-default.jpg
 navigation:
   - title: Articles
     url: /posts
@@ -22,18 +19,16 @@ footerLinks:
     url: /now
   - title: Colophon
     url: /colophon
-# Rendered at /social. `category` is free-form — whatever categories your
-# entries use are what render there, in the order they first appear below.
 social:
   - name: GitHub
     url: https://github.com/ak0r
-    username: ak0r                    # ← replace
+    username: ak0r
     category: Building
     description: Code and open source work.
     icon: github
   - name: Codeberg
-    url: https://codeberg.org/amitk    # ← replace
-    username: amitk                    # ← replace
+    url: https://codeberg.org/amitk
+    username: amitk
     category: Building
     icon: codeberg
   - name: RSS
@@ -41,13 +36,8 @@ social:
     category: Writing
     description: Subscribe to new posts and notes.
     icon: rss
-  # - name: Medium
-  #   url: https://medium.com/@username  # ← replace or remove
-  #   username: username
-  #   category: Writing
-  #   icon: medium
 heroText: Travel stories, field notes, photography, tech, and everything that sparks curiosity.
-footerCredits: "© Amit Kulkarni"
+footerCredits: © Amit Kulkarni
 postsPerPage: 8
 recentPosts: 4
 showLogo: false
@@ -69,105 +59,73 @@ browse:
       slug: places
       title: Places
 ---
-This file lives in the Obsidian vault alongside the rest of the content — edit the frontmatter above like any other note. Only the frontmatter is read by the site (via `getConfig()` in `src/utils/config.ts`); everything below this line is for you, not for the build. The file's own name gives it its id (`config`) — don't add an `id` field.
+This file lives in the Obsidian vault alongside the rest of the content — edit the frontmatter above like any other note. Only the frontmatter is read by the site.
 
-Frontmatter is merged over the defaults in `src/site.config.ts` — only include the fields you want to override. `author` merges one level deep (setting just `author.bio` won't wipe `author.name`); everything else (`navigation`, `social`, `browse.dimensions`, etc.) is a full replace, not a merge.
+## Site Configuration Reference
 
-## Site identity
-- **title** — site name. Shown in the header, browser tab (` · <title>` on every page), and OG/social cards.
-- **description** — one-line site description. Default meta description for pages that don't set their own.
-- **url** — canonical domain. Also set `site` in `astro.config.mjs` to the same value (Astro needs it at the config level for sitemap/canonical URL generation; this field is for anywhere the site reads its own config at render time, e.g. structured data).
-- **locale** — BCP-47 locale tag (`en`, `en-IN`, ...).
+> [!NOTE]
+> **This file lives in your Obsidian vault alongside the rest of your content.**
+> Edit the frontmatter above like any other note. Only the frontmatter is read by the site (via `getConfig()` in `src/utils/config.ts`). Everything below the frontmatter is for your reference only and is never rendered publicly.
+>
+> The file's own filename gives it its identifier (`config`) — **do not add an `id` field**.
 
-## Author
-- **author.name** — required if you set `author` at all. Used in article JSON-LD (`author.name` on every post/note's structured data) and wherever the site credits an author.
-- **author.handle** — your identity on `/social` (`{handle}@`). Falls back to a slugified `author.name` if unset — set it explicitly if that wouldn't read as a real handle (e.g. a studio/brand name).
-- **author.bio** — short line about you. Not currently rendered anywhere in the UI as of this writing — safe to fill in for future use.
-- **author.url** — your personal/portfolio site.
-- **author.avatar** — path under `/public`. Commented out until you add one.
+---
 
-## Assets
-- **logo** — path under `/public`, only used if `showLogo: true`.
-- **ogImage** — fallback OG image path. Leave unset to use the generated per-page OG images from `/og/...png` (see `src/pages/og/[...path].png.ts`).
+## How Configuration Merging Works
 
-## Navigation
-- **navigation** — top nav bar links, `{ title, url }[]`, in display order.
-- **footerLinks** — footer links, same shape.
+Frontmatter defined in this file is merged over the theme defaults in `src/site.config.ts`:
 
-## Social
+- **Selective Overrides**: Only specify the fields you wish to override.
+- **Deep Merge on `author`**: The `author` object merges one level deep (setting just `author.avatar` will not wipe out `author.name`).
+- **Full Replacement on Arrays & Objects**: Everything else (`headerLinks`, `footerLinks`, `socialLinks`, `browse.dimensions`, etc.) is a **full replacement**, not a merge. To add a link, provide the complete list.
 
-- **social** — rendered at `/social`, grouped by `category`.
+---
 
-  `{ name, url, username?, category, description?, icon? }[]`.
+## Field Reference
 
-  - **name** — platform name, shown as the link label.
+### Basic Site Metadata
 
-  - **category** — free-form; not an enum. Categories render only if at
+| Field | Type | Description |
+| :--- | :--- | :--- |
+| `title` | `string` | The title of your site. Used in the site header, HTML `<title>` tag, OpenGraph cards, and RSS feed. |
+| `description` | `string` | Default meta description for the homepage and fallback for pages/posts without a description. |
+| `locale` | `string` | Language code (e.g. `en`, `en-IN`, `mr`). Sets the `<html lang="...">` attribute and localized dates. |
 
-    least one entry uses them, in first-appearance order.
+---
 
-  - **username** — your handle on that platform. Shown on hover/focus in
+### Author Information
 
-    the `/social` hero; if omitted, `name` is used instead.
+Merges with defaults in `src/site.config.ts`.
 
-  - **description** — optional one-line note under the link.
+| Field | Type | Description |
+| :--- | :--- | :--- |
+| `author.name` | `string` | Display name of the author. Used in structured data (JSON-LD) and About/Author blocks. |
+| `author.url` | `string` | (Optional) Link to author's personal website, profile, or portfolio. |
+| `author.avatar` | `string` | (Optional) Path to avatar image (e.g. `/images/avatar.svg` or `/avatar.png`). Appears in the site header and author blocks. |
 
-  - **icon** — optional, restricted to `github | codeberg | mastodon |
+---
 
-    twitter | rss | email | instagram | youtube | medium | flickr |
+### Navigation & Footer Links
 
-    polarsteps | linkedin` — anything else fails the schema. Omit for a
+Arrays of `{ label, url }`. Providing these completely overrides default links.
 
-    plain text link.
+| Field | Type | Description |
+| :--- | :--- | :--- |
+| `headerLinks` | `array` | Top navigation links displayed in the header. Set to `[]` to remove all header links. |
+| `footerLinks` | `array` | Secondary links displayed at the bottom of the footer (e.g. `/now`, `/colophon`, `/rss.xml`). |
+| `socialLinks` | `array` | Social profile links displayed in the footer (e.g. Mastodon, GitHub, BlueSky). |
+| `footerCredits` | `string` | (Optional) Custom credit text appearing before the footer links (e.g. `Built with Tiny`). |
 
-  
+---
 
-## Content display
+### Browse Dimensions (`browse.dimensions`)
 
-  
+Configures multi-dimensional taxonomy browsing on the `/browse` page.
 
-- **heroText** — opening line on the homepage, under the site title.
+Each dimension maps a frontmatter property from your posts to an interactive browse index:
 
-- **footerCredits** — footer text. Omit the field entirely to hide it.
-
-- **postsPerPage** — posts per archive/listing page.
-
-- **recentPosts** — how many recent posts/notes show on the homepage.
-
-  
-
-## Flags
-
-  
-
-- **showLogo** — show `logo` in the header instead of the text title.
-
-  
-
-## Browse
-
-  
-
-Each entry in `browse.dimensions` turns post/note frontmatter into a
-
-browsable index at `/browse/<slug>/`:
-
-  
-
-- **key** — where the value comes from. Built-in: `published` (groups by
-
-  year), `category`, `tags`. Anything else looks up `meta.<key>` on each
-
-  post/note.
-
-- **slug** — URL segment (`/browse/<slug>/`).
-
-- **title** — display name for the dimension's index page.
-
-  
-
-Unconfigured `meta` keys on your posts/notes are simply not browsable —
-
-they don't error, they're just ignored until you add a dimension entry
-
-for them here.
+| Subfield | Type | Description |
+| :--- | :--- | :--- |
+| `key` | `string` | The frontmatter property key in post Markdown files to index (e.g. `tags`, `published` for year grouping, or custom metadata keys like `topic`, `category`, `countries`). |
+| `slug` | `string` | The URL path segment under `/browse/` (e.g. `tags` creates `/browse/tags/[tag]`, `years` creates `/browse/years/[year]`). |
+| `label` | `string` | Human-readable title displayed on the `/browse` directory page. |

@@ -1,7 +1,8 @@
 ---
 title: "{{title}}"
 description: ""
-published: {{date}}
+published:
+  "{ date }":
 category: ""
 theme: ""
 tags: ""
