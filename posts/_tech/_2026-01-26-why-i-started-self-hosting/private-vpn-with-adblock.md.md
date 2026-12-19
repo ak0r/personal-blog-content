@@ -6,7 +6,7 @@ published: 2026-02-02
 tags:
   - self-hosting
   - privacy
-cover: "[[posts/_tech/2026-01-26-why-i-started-self-hosting/attachments/adguard.png]]"
+cover: "[[posts/_tech/_2026-01-26-why-i-started-self-hosting/attachments/adguard.png]]"
 draft: true
 meta:
   series: Why I Started Self-Hosting

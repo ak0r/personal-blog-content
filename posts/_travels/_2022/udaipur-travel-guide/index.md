@@ -13,7 +13,7 @@ lang: en
 meta:
   category: travels
 ---
-If anyone asks me what’s my favourite city in India then the answer would be the city of lakes - [Udaipur](https://amitkul.in/tag/udaipur/). It's one of the most beautiful cities in [Rajasthan](https://amitkul.in/tag/rajasthan/), spread across seven lakes and surrounded by the green, hilly Aravali Range. It also has a slew of nicknames like White City of India or India's most romantic city. Some also call it the Venice of the East, while others refer to it as the City of Lakes. And this could be just the shortest travel blog by me. This city quickly climbed up to the top on the list of favourite places on the very first day of our visit here. It’s that beautiful. I've created this travel guide to share everything you need to know about visiting Udaipur.
+If anyone asks me what’s my favourite city in India then the answer would be the city of lakes - Udaipur. It's one of the most beautiful cities in Rajasthan, spread across seven lakes and surrounded by the green, hilly Aravali Range. It also has a slew of nicknames like White City of India or India's most romantic city. Some also call it the Venice of the East, while others refer to it as the City of Lakes. And this could be just the shortest travel blog by me. This city quickly climbed up to the top on the list of favourite places on the very first day of our visit here. It’s that beautiful. I've created this travel guide to share everything you need to know about visiting Udaipur.
 
 
 After checking into our lovely [backpackers' hostel](https://www.booking.com/hotel/in/shalom-backpackers-udaipur.en-gb.html), my wife and I unpacked our bags and decided to go for a walk nearby. Fortunately, the ghats were only a five-minute walk away from our hostel, and we had a beautiful view of the lake from our terrace. I'd read that Gangaur Ghat was one of the best places in the city to watch the sunset, and we were astounded by what we saw. We experienced one of the best cityscapes and sunsets while relaxing on the Gangaur ghat.
@@ -73,7 +73,7 @@ One of the most appealing things to do in Udaipur is to visit the palatial havel
 
 **Take a day trip to Chittorgarh**
 
-[Chittorgarh Fort](https://amitkul.in/chittorgarh-rajasthan/) [Chittorgarh](posts/_travels/_2022/chittorgarh-rajasthan/index.md) is massive — one of India's largest — and sprawls across 700 acres on a hill overlooking the city. The complex is filled with temples, palaces, gates, and towers, each one intricate and majestic. When I was planning blogs for this trip, I was unsure about writing a separate blog about [Chittorgarh](https://amitkul.in/chittorgarh-rajasthan/), but I ended up doing so.
+[Chittorgarh Fort](/posts/chittorgarh-rajasthan) [Chittorgarh](posts/_travels/_2022/chittorgarh-rajasthan/index.md) is massive — one of India's largest — and sprawls across 700 acres on a hill overlooking the city. The complex is filled with temples, palaces, gates, and towers, each one intricate and majestic. When I was planning blogs for this trip, I was unsure about writing a separate blog about [Chittorgarh](/posts/chittorgarh-rajasthan), but I ended up doing so.
 
 **Don't miss the shopping fun**
 
