@@ -1,6 +1,6 @@
 ---
 title: "[Two Spaces]"
-description: Travel stories, photography, tech, and notes from a curious life.
+description: Hiking in the Sahyadri, travel across India and beyond, and the odd tech note, in Marathi and English. By Amit Kulkarni.
 locale: en
 author:
   name: Amit Kulkarni
@@ -20,8 +20,6 @@ footerLinks:
 socialLinks:
   - label: GitHub
     url: https://github.com/ak0r
-  - label: Codeberg
-    url: https://codeberg.org/amitk
   - label: RSS
     url: /rss.xml
 footerCredits: © Amit Kulkarni

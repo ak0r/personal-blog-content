@@ -1,32 +1,37 @@
 ---
-title: Who is Amit K?
-published: 2026-01-01
+title: About
+updated: 2026-12-19
 ---
-**I'm Amit** — I work in technology and travel whenever I can manage it.
+I'm Amit Kulkarni. Amit K, if you're in a hurry.
 
-During the week, I'm building and maintaining systems for a living. Currently working on architecture of Specs Driven Development, dealing with data pipelines, and making sure production environments stay stable. It's the kind of work where you solve interesting problems on good days and put out fires on bad ones.
+For years, Sinhagad sat on the horizon and laughed at me every time I spent another weekend at an office desk. So I started exploring the Sahyadri. First the forts around Pune, then across Maharashtra. But the curiosity stayed, and slowly Maharashtra stopped being my comfort zone. I travelled across India: the deserts of Rajasthan, the rain of Meghalaya, a jungle safari deep in the forest. And eventually, a stamp in my passport, and a few corners of the world.
 
-Outside of work, I try to travel. Not constantly, but regularly enough to have accumulated some stories and photos. I prefer cities over resorts, nature over parties, public transport over rental cars, and getting lost in neighbourhoods over following guidebooks.
+Not all of it is written here. I write when I'm ready to, and I take photos mostly for myself, so the road has always had more stories than this blog.
+
+The travelling changed, and I think I did too. The early hikes were about reaching the top. These days I'm just as happy on the way around it, watching how people live, what they eat, what they've held on to.
 
 ![Amit K](pages/attachments/me-wide.jpg)
-## From the Terminals
 
-I work as a Solution Architect by day, but I create my own things during off-hours. The technical content on this blog comes from the experiments I do — solutions to problems I've faced, tools I've found useful, and occasional rants about things that don't work the way they should.
+During the week I'm an architect, the kind who draws boxes and arrows instead of buildings, and lately a lot of the arrows point at AI. That's the second space in [Two Spaces]. Space matters in code: two in the wrong place and nothing runs. It matters on the road too: most of what I remember from a trip happened somewhere between two places.
 
-## To the Trails
+## Streets
 
-I'm not a full-time traveller or content creator. Just someone who likes exploring new places when time and budget allow. My travel style is straightforward: pick a destination, do some minimal planning, spend most of the time walking around, and take photos along the way.
+Most of the older posts here are hiking in the Sahyadri, written in Marathi, the way we talked on those trails. The newer ones travel further and are often in English.
 
-The galleries here are collections from these trips. No expensive equipment, no perfect lighting — just photos taken with my phone or my Nikon camera, capturing whatever caught my eye at the moment.
+I prefer cities over resorts, nature over parties, public transport over rental cars, and getting lost in neighbourhoods over following guidebooks.
 
-## This Site
+## Systems
 
-I built this as a personal archive more than anything else. A place to document both the technical work and the travel experiences. No ads, no newsletter signups, no "growth hacking" — just writing when I have something to say.
+The tech posts come from what I build after hours: the theme this site runs on, a plugin or two, a small server of my own where I'm also the IT department. Problems I've had to solve, tools that earned their place, and the occasional rant about things that don't work the way they should.
 
-I write everything in Obsidian, and the site runs on [Tiny](https://github.com/thelocalhoststudio/tiny), a small Astro theme I make and share openly.
+## Through the lens
 
-If the technical posts help someone debug a similar issue, great. If the travel photos inspire someone's next trip, even better. If you're just browsing, that's fine too.
+The camera has been along for all of it. These days it's a Fujifilm in one hand and a Samsung phone in the other, and the photos are mostly for my own peace. If a few end up in a post, that's a bonus.
 
-## Connect
+## This site
 
-I'm on [Bluesky](https://bsky.app/profile/amitkul.bsky.social), [Twitter/X](https://x.com/trekography), and [LinkedIn](https://linkedin.com/u/amitshrikulkarni). Feel free to reach out if you want to discuss tech, swap travel recommendations, or debate the best food joints in Pune.
+A personal archive more than anything else. No ads, no newsletter pop-ups, no "growth hacking". I write when I have something to say, in whichever language it wants to be said in.
+
+## Say hello
+
+I'm on [Instagram](https://instagram.com/trekography), [X](https://x.com/trekography) and [Bluesky](https://bsky.app/profile/amitkul.bsky.social). Write if you want to talk hiking, swap travel ideas, or argue about the best misal in Pune.
