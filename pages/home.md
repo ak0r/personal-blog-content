@@ -12,6 +12,6 @@ Somewhere along the way the destination stopped being the point. Every trip left
 
 During the week I live in another kind of space, the one programmers fight about: whitespace, the gap that decides whether code runs or crashes. That one gets the odd post too.
 
-(The brackets in the name are the space. Yes, I thought about that for longer than I should have.)
+[The brackets in the name are the spaces. Yes, I thought about that for longer than I should have.]
 
 That's me in ten seconds. Want the longer version? Head over to [/about](/about). Or find me on [Instagram](https://instagram.com/trekography), [X](https://x.com/trekography) and [GitHub](https://github.com/ak0r).
