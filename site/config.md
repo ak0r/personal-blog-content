@@ -17,8 +17,6 @@ footerLinks:
     url: /about
   - label: Now
     url: /now
-  - label: Colophon
-    url: /colophon
 socialLinks:
   - label: GitHub
     url: https://github.com/ak0r

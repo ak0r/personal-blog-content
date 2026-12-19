@@ -23,6 +23,8 @@ The galleries here are collections from these trips. No expensive equipment, no 
 
 I built this as a personal archive more than anything else. A place to document both the technical work and the travel experiences. No ads, no newsletter signups, no "growth hacking" — just writing when I have something to say.
 
+I write everything in Obsidian, and the site runs on [Tiny](https://github.com/thelocalhoststudio/tiny), a small Astro theme I make and share openly.
+
 If the technical posts help someone debug a similar issue, great. If the travel photos inspire someone's next trip, even better. If you're just browsing, that's fine too.
 
 ## Connect
