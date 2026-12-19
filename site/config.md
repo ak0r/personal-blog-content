@@ -18,6 +18,8 @@ footerLinks:
   - label: Now
     url: /now
 socialLinks:
+	- label: X
+    url: https://x.com/trekography
   - label: GitHub
     url: https://github.com/ak0r
   - label: RSS
