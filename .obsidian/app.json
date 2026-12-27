@@ -7,6 +7,5 @@
   "trashOption": "local",
   "useMarkdownLinks": true,
   "alwaysUpdateLinks": true,
-  "tabSize": 2,
-  "useTab": true
+  "tabSize": 2
 }
