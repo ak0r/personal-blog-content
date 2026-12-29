@@ -1,0 +1,43 @@
+name: Publish
+
+# The Publish button in Pages CMS (see actions in .pages.yml).
+# Merges preview into main, then updates the blog as a [sync] commit does.
+on:
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: Filled in by Pages CMS. Leave empty when running by hand.
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Merge preview into main
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          if git show-ref --verify --quiet refs/remotes/origin/preview &&
+             ! git merge-base --is-ancestor origin/preview HEAD; then
+            if ! git merge --no-ff -m "[sync] Publish from Pages CMS" origin/preview; then
+              echo "::error::The same lines changed on main and preview. Open a pull request from preview to main and resolve them there."
+              exit 1
+            fi
+            git push --atomic origin HEAD:refs/heads/main HEAD:refs/heads/preview
+          fi
+      # A push made by a workflow does not start "Sync to Blog", so ask for the build here.
+      - uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.ASTRO_REPO_PAT }}
+          repository: ak0r/personal-blog
+          event-type: vault-sync

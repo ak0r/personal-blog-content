@@ -15,21 +15,39 @@ media:
     rename: safe
 
 settings:
+  # "Open page" links: the live site for main, the Cloudflare preview for preview.
+  site:
+    branches:
+      main: { url: https://amitkul.in }
+      preview: { url: https://preview.amitkul.pages.dev }
   content:
     merge: true
   commit:
-    # No [sync] prefix, so a save is stored but not published.
+    # No [sync] prefix, so a save is stored but not published. Use the Publish button.
     templates:
       create: 'content: add {path}'
       update: 'content: update {path}'
       delete: 'content: delete {path}'
       rename: 'content: rename {oldPath} to {newPath}'
 
+actions:
+  # Merges the preview branch into main and updates amitkul.in.
+  - name: publish
+    label: Publish
+    icon: Rocket01
+    workflow: publish.yml
+    ref: main
+    confirm:
+      title: Publish to amitkul.in?
+      message: Everything saved on the preview and main branches goes live.
+      button: Publish
+
 content:
   - name: posts
     label: Posts
     type: collection
     path: posts
+    site: { path: '/posts/{fields.slug}/' }
     # The folder follows the category: travels -> _travels, tech -> _tech.
     filename: '/_{fields.meta.category}/_{year}/{fields.slug}/index.md'
     view:
@@ -68,6 +86,7 @@ content:
     label: Pages
     type: collection
     path: pages
+    site: { path: '/{basename}/' }
     filename: '{primary}.md'
     operations: { create: false, rename: false, delete: false }
     fields:
