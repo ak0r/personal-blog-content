@@ -71,7 +71,7 @@ So yes, Dudhwa is in India. You may wait longer there than in the famous reserve
 
 ## A few useful things
 
-- **When:** the park is open for safaris from 15 November to 15 June. We went in December: misty mornings, and properly cold in an open gypsy, so pack warm layers. And something waterproof, just in case.
+- **When:** the safari season has opened on 1 November since 2025, and runs to 15 June. We went in December: misty mornings, and properly cold in an open gypsy, so pack warm layers. And something waterproof, just in case.
 - **Getting there:** fly to Lucknow, then drive about 228 km. It took us around five hours.
 - **How long:** three to five days. Sightings here take patience, and one rainy day can wipe out a whole day's safaris, as it did for us.
 - **Booking:** safaris are booked online through the [UP Ecotourism portal](https://ecotourism.up.gov.in/zoo/dudhwaNationalpark?category=2&destinationId=102), which also lists the fees.
