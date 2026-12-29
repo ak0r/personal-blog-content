@@ -73,7 +73,7 @@ One of the most appealing things to do in Udaipur is to visit the palatial havel
 
 **Take a day trip to Chittorgarh**
 
-[Chittorgarh Fort](/posts/chittorgarh-rajasthan) [Chittorgarh](posts/_travels/_2022/chittorgarh-rajasthan/index.md) is massive — one of India's largest — and sprawls across 700 acres on a hill overlooking the city. The complex is filled with temples, palaces, gates, and towers, each one intricate and majestic. When I was planning blogs for this trip, I was unsure about writing a separate blog about [Chittorgarh](/posts/chittorgarh-rajasthan), but I ended up doing so.
+[Chittorgarh Fort](/posts/chittorgarh-rajasthan) is massive — one of India's largest — and sprawls across 700 acres on a hill overlooking the city. The complex is filled with temples, palaces, gates, and towers, each one intricate and majestic. When I was planning blogs for this trip, I was unsure about writing a separate blog about [Chittorgarh](/posts/chittorgarh-rajasthan), but I ended up doing so.
 
 **Don't miss the shopping fun**
 
