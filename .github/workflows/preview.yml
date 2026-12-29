@@ -1,0 +1,39 @@
+name: Preview
+
+# The "preview" branch holds edits waiting for review.
+# - A save on it asks personal-blog for a preview build of that commit.
+# - A push to main brings it up to date, unless it has unpublished edits.
+on:
+  push:
+    branches: [main, preview]
+
+permissions:
+  contents: write
+
+jobs:
+  build-preview:
+    if: github.ref_name == 'preview'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.ASTRO_REPO_PAT }}
+          repository: ak0r/personal-blog
+          event-type: vault-preview
+          client-payload: '{"sha": "${{ github.sha }}"}'
+
+  update-preview:
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Bring preview up to date with main
+        run: |
+          if git show-ref --verify --quiet refs/remotes/origin/preview &&
+             ! git merge-base --is-ancestor origin/preview HEAD; then
+            echo "preview has unpublished edits. Leaving it as it is."
+            exit 0
+          fi
+          git push origin HEAD:refs/heads/preview
