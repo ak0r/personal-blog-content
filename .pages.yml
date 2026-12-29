@@ -1,0 +1,78 @@
+# Settings for Pages CMS (app.pagescms.org). Tiny and Obsidian ignore this file.
+media:
+  - name: posts
+    label: Post images
+    input: posts
+    output: posts
+    categories: [image]
+    rename: safe
+  # Tiny only finds an image if it is in the same top folder as the file using it.
+  - name: pages
+    label: Page images
+    input: pages
+    output: pages
+    categories: [image]
+    rename: safe
+
+settings:
+  content:
+    merge: true
+  commit:
+    # No [sync] prefix, so a save is stored but not published.
+    templates:
+      create: 'content: add {path}'
+      update: 'content: update {path}'
+      delete: 'content: delete {path}'
+      rename: 'content: rename {oldPath} to {newPath}'
+
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: posts
+    # The folder follows the category: travels -> _travels, tech -> _tech.
+    filename: '/_{fields.meta.category}/_{year}/{fields.slug}/index.md'
+    view:
+      fields: [title, published, lang, draft]
+      primary: title
+      sort: [published, title]
+      search: [title, tags]
+      default: { sort: published, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: slug, label: URL slug, type: string, required: true }
+      - { name: description, label: Description, type: text }
+      - { name: published, label: Published, type: date, required: true }
+      # Text, not an image picker: the picker refuses to save the [[path]] covers older posts use.
+      - { name: cover, label: Cover image path, type: string, description: "For example posts/_uploads/photo.jpg" }
+      - { name: draft, label: Draft, type: boolean }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: lang, label: Language, type: select, options: { values: [en, mr] } }
+      - name: meta
+        label: Details
+        type: object
+        fields:
+          - { name: category, label: Category, type: select, required: true, options: { values: [travels, tech] } }
+      - name: body
+        label: Post
+        type: rich-text
+        options:
+          media: posts
+          path: posts/_uploads # pasted and dropped images land here
+          preserve:
+            # Without these, the visual editor breaks callouts and wikilinks.
+            - { start: '[!', end: ']' }
+            - { start: '![[', end: ']]' }
+            - { start: '[[', end: ']]' }
+  - name: pages
+    label: Pages
+    type: collection
+    path: pages
+    filename: '{primary}.md'
+    operations: { create: false, rename: false, delete: false }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: description, label: Description, type: text }
+      - { name: updated, label: Updated, type: date }
+      - { name: lang, label: Language, type: string }
+      - { name: body, label: Page, type: rich-text, options: { media: pages, path: pages/attachments, preserve: [{ start: '[!', end: ']' }, { start: '![[', end: ']]' }, { start: '[[', end: ']]' }] } }
